@@ -1,0 +1,61 @@
+{
+  "id": "gluteo-mayor",
+  "tipo": "musculo",
+  "mallas": [
+    "gluteus-maximus-muscle"
+  ],
+  "nombre": {
+    "es": "Glúteo mayor",
+    "la": "Musculus gluteus maximus"
+  },
+  "tambien_conocido": [
+    "glúteos",
+    "cola"
+  ],
+  "explicacion": "Es el músculo más grande de la cola y uno de los más potentes del cuerpo. Trabaja al subir escaleras, al levantarte de una silla y al correr.",
+  "origen": [
+    "Cara posterior del ilion, sacro y cóccix",
+    "Ligamento sacrotuberoso"
+  ],
+  "insercion": [
+    "Tracto iliotibial",
+    "Tuberosidad glútea del fémur"
+  ],
+  "accion": [
+    "Extiende la cadera llevando el muslo hacia atrás",
+    "Rota el muslo hacia afuera",
+    "Endereza el tronco desde la posición inclinada"
+  ],
+  "inervacion": {
+    "nervio": "Nervio glúteo inferior",
+    "raices": "L5-S2"
+  },
+  "articulaciones": [
+    "Cadera"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Isquiotibiales",
+      "ficha": "biceps-femoral"
+    },
+    {
+      "nombre": "Aductor mayor",
+      "ficha": "aductor-mayor"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Iliopsoas",
+      "ficha": "iliopsoas"
+    },
+    {
+      "nombre": "Recto femoral",
+      "ficha": "recto-femoral"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Pierde fuerza con el sedentarismo. Cuando no hace su parte, la zona lumbar y los isquiotibiales terminan compensando.",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}

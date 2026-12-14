@@ -1,0 +1,57 @@
+{
+  "id": "gastrocnemio",
+  "tipo": "musculo",
+  "mallas": [
+    "medial-head-of-gastrocnemius",
+    "lateral-head-of-gastrocnemius"
+  ],
+  "nombre": {
+    "es": "Gastrocnemio",
+    "la": "Musculus gastrocnemius"
+  },
+  "tambien_conocido": [
+    "gemelos",
+    "pantorrilla"
+  ],
+  "explicacion": "Es el músculo que le da forma a la pantorrilla, con sus dos cabezas. Da el impulso al caminar, correr y saltar, y trabaja al máximo con la rodilla estirada.",
+  "origen": [
+    "Cabeza medial: cara posterior del cóndilo medial del fémur",
+    "Cabeza lateral: cara externa del cóndilo lateral del fémur"
+  ],
+  "insercion": [
+    "Calcáneo, a través del tendón calcáneo (de Aquiles)"
+  ],
+  "accion": [
+    "Pone el pie en punta (flexión plantar del tobillo)",
+    "Ayuda a doblar la rodilla"
+  ],
+  "inervacion": {
+    "nervio": "Nervio tibial",
+    "raices": "S1-S2"
+  },
+  "articulaciones": [
+    "Rodilla",
+    "Tobillo"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Sóleo",
+      "ficha": "soleo"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Tibial anterior",
+      "ficha": "tibial-anterior"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "El tendón de Aquiles pierde elasticidad con la edad. La cabeza medial es la que típicamente se desgarra en personas de mediana edad que hacen deporte de forma ocasional.",
+    "lesiones": [
+      "Desgarro de la cabeza medial, conocido como \"pierna de tenista\"",
+      "Tendinopatía del tendón de Aquiles",
+      "Rotura del tendón de Aquiles"
+    ]
+  },
+  "revision": "sin-revisar"
+}

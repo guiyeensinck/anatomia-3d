@@ -1,0 +1,73 @@
+{
+  "id": "pectoral-mayor",
+  "tipo": "musculo",
+  "mallas": [
+    "clavicular-head-of-pectoralis-major-muscle",
+    "sternocostal-head-of-pectoralis-major-muscle",
+    "abdominal-part-of-pectoralis-major-muscle"
+  ],
+  "nombre": {
+    "es": "Pectoral mayor",
+    "la": "Musculus pectoralis major"
+  },
+  "tambien_conocido": [
+    "pectoral",
+    "pecho"
+  ],
+  "explicacion": "Es el músculo grande del pecho. Trabaja al empujar, al abrazar y al llevar el brazo hacia el centro del cuerpo.",
+  "origen": [
+    "Porción clavicular: mitad interna de la clavícula",
+    "Porción esternocostal: esternón y cartílagos de las primeras seis costillas",
+    "Porción abdominal: vaina del músculo recto abdominal"
+  ],
+  "insercion": [
+    "Cresta del tubérculo mayor del húmero"
+  ],
+  "accion": [
+    "Acerca el brazo al cuerpo y lo cruza por delante del pecho",
+    "Rota el brazo hacia adentro",
+    "Las fibras claviculares ayudan a llevar el brazo hacia adelante"
+  ],
+  "inervacion": {
+    "nervio": "Nervios pectorales lateral y medial",
+    "raices": "C5-T1"
+  },
+  "articulaciones": [
+    "Hombro (glenohumeral)"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Deltoides, porción anterior",
+      "ficha": "deltoides"
+    },
+    {
+      "nombre": "Dorsal ancho",
+      "ficha": "dorsal-ancho"
+    },
+    {
+      "nombre": "Subescapular",
+      "ficha": "subescapular"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Deltoides, porción posterior",
+      "ficha": "deltoides"
+    },
+    {
+      "nombre": "Infraespinoso",
+      "ficha": "infraespinoso"
+    },
+    {
+      "nombre": "Romboides mayor",
+      "ficha": "romboides-mayor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Cuando está acortado tira los hombros hacia adelante, algo frecuente después de años de trabajo sentado.",
+    "lesiones": [
+      "Rotura del tendón en ejercicios de empuje con mucha carga, poco frecuente"
+    ]
+  },
+  "revision": "sin-revisar"
+}

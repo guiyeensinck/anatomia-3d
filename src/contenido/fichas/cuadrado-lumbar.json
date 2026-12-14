@@ -1,0 +1,54 @@
+{
+  "id": "cuadrado-lumbar",
+  "tipo": "musculo",
+  "mallas": [
+    "quadratus-lumborum-muscle"
+  ],
+  "nombre": {
+    "es": "Cuadrado lumbar",
+    "la": "Musculus quadratus lumborum"
+  },
+  "tambien_conocido": [],
+  "explicacion": "Es un músculo profundo de la cintura, entre la última costilla y la pelvis. Trabaja al inclinarte hacia un costado y al llevar peso en una sola mano.",
+  "origen": [
+    "Cresta ilíaca y ligamento iliolumbar"
+  ],
+  "insercion": [
+    "Última costilla",
+    "Apófisis transversas de las primeras cuatro vértebras lumbares"
+  ],
+  "accion": [
+    "Inclina el tronco hacia su lado",
+    "Eleva la cadera de su lado",
+    "Fija la última costilla durante la respiración"
+  ],
+  "inervacion": {
+    "nervio": "Ramos anteriores de los nervios subcostal y lumbares",
+    "raices": "T12-L4"
+  },
+  "articulaciones": [
+    "Columna lumbar"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Erector de la columna",
+      "ficha": "erector-de-la-columna"
+    },
+    {
+      "nombre": "Oblicuos del mismo lado",
+      "ficha": "oblicuo-interno"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Cuadrado lumbar del lado contrario"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Suele cargarse de tensión con el sedentarismo y al estar mucho tiempo sentado.",
+    "lesiones": [
+      "Dolor lumbar a un costado de la columna"
+    ]
+  },
+  "revision": "sin-revisar"
+}

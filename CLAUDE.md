@@ -60,6 +60,40 @@ La capa `tendones` del visor incluye las mallas con capa `tendones` y además la
 
 Railway Websites (CDN estático, sin contenedor). Cada push a `main` despliega solo. Ver README.
 
+## Fichas anatómicas
+
+Un JSON por estructura en `src/contenido/fichas/<id>.json`. Se cargan todas al compilar (`src/datos/fichas.ts`). Una ficha es una estructura tal como la piensa una persona ("bíceps braquial"), no una malla: agrupa todas sus mallas (cabezas, porciones) y vale para los dos lados.
+
+```jsonc
+{
+  "id": "biceps-braquial",            // slug en español; igual al nombre del archivo; no se renombra
+  "tipo": "musculo",                  // por ahora el único tipo
+  "mallas": ["long-head-of-biceps-brachii", "short-head-of-biceps-brachii"], // IDs de malla SIN _l/_r
+  "nombre": { "es": "Bíceps braquial", "la": "Musculus biceps brachii" },
+  "tambien_conocido": ["bíceps"],     // nombres comunes; el buscador los usa
+  "explicacion": "2 o 3 oraciones en lenguaje llano.",
+  "origen": ["..."],                  // listas de frases cortas
+  "insercion": ["..."],
+  "accion": ["..."],
+  "inervacion": { "nervio": "Nervio musculocutáneo", "raices": "C5-C6" },
+  "articulaciones": ["Hombro (glenohumeral)", "Codo"],
+  "agonistas": [{ "nombre": "Braquial", "ficha": "braquial" }, { "nombre": "Braquiorradial" }],
+  "antagonistas": [{ "nombre": "Tríceps braquial", "ficha": "triceps-braquial" }],
+  "a_los_50": { "cambios": "Cambios típicos con la edad.", "lesiones": ["Lesión frecuente"] },
+  "revision": "sin-revisar"           // o "revisada" cuando la vio un profesional
+}
+```
+
+Reglas:
+
+- Una malla pertenece a una sola ficha. Al tocar cualquiera de sus mallas se abre la ficha y se resalta la estructura completa de ese lado; aislar, ocultar y centrar actúan sobre el grupo (`grupoDe`).
+- En `agonistas` y `antagonistas`, `ficha` es opcional: si está, el nombre es un enlace a esa ficha; si no, es solo texto. `nombre` puede aclarar la porción ("Deltoides, porción anterior").
+- No inventar. Un campo dudoso queda vacío (`""` o `[]`); la interfaz no muestra secciones vacías. `a_los_50` vacío significa que no hay nada que se pueda afirmar con seguridad.
+- Español rioplatense y lenguaje llano; el término técnico va entre paréntesis la primera vez ("abducción").
+- Después de tocar una ficha: `npm run validar`. Verifica el esquema, que las mallas existan, que los enlaces apunten a fichas reales, compara el nervio con `nervio_fuente` del modelo y regenera la tabla de campos vacíos de `PENDIENTES.md`. El build corre el validador y falla si hay errores.
+
+Para sumar una ficha: buscar los IDs de malla en `public/modelo/manifest.json` (por `nombre_en` o `nombre_es`), crear el JSON, correr `npm run validar`.
+
 ## Pendiente de documentar en próximas fases
 
-Esquema de los JSON de fichas anatómicas (Fase 3) y de ejercicios, y cómo sumar un ejercicio (Fase 5).
+Esquema de los JSON de ejercicios y cómo sumar un ejercicio (Fase 5).

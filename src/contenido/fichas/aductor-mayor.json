@@ -1,0 +1,65 @@
+{
+  "id": "aductor-mayor",
+  "tipo": "musculo",
+  "mallas": [
+    "adductor-magnus"
+  ],
+  "nombre": {
+    "es": "Aductor mayor",
+    "la": "Musculus adductor magnus"
+  },
+  "tambien_conocido": [
+    "aductores"
+  ],
+  "explicacion": "Es el más grande de los aductores y ocupa buena parte de la cara interna del muslo. Además de cerrar las piernas, ayuda al glúteo mayor a extender la cadera.",
+  "origen": [
+    "Rama inferior del pubis y rama del isquion (porción aductora)",
+    "Tuberosidad isquiática (porción isquiotibial)"
+  ],
+  "insercion": [
+    "Línea áspera del fémur",
+    "Tubérculo del aductor, sobre el cóndilo medial del fémur"
+  ],
+  "accion": [
+    "Acerca el muslo a la línea media",
+    "La porción isquiotibial extiende la cadera"
+  ],
+  "inervacion": {
+    "nervio": "Nervio obturador para la porción aductora y nervio ciático, porción tibial, para la porción isquiotibial",
+    "raices": "L2-L4"
+  },
+  "articulaciones": [
+    "Cadera"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Aductor largo",
+      "ficha": "aductor-largo"
+    },
+    {
+      "nombre": "Glúteo mayor",
+      "ficha": "gluteo-mayor"
+    },
+    {
+      "nombre": "Isquiotibiales",
+      "ficha": "biceps-femoral"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Glúteo medio",
+      "ficha": "gluteo-medio"
+    },
+    {
+      "nombre": "Tensor de la fascia lata",
+      "ficha": "tensor-de-la-fascia-lata"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Desgarro o tendinopatía de aductores"
+    ]
+  },
+  "revision": "sin-revisar"
+}

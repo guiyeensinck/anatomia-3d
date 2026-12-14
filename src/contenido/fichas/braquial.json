@@ -1,0 +1,51 @@
+{
+  "id": "braquial",
+  "tipo": "musculo",
+  "mallas": [
+    "brachialis-muscle"
+  ],
+  "nombre": {
+    "es": "Braquial",
+    "la": "Musculus brachialis"
+  },
+  "tambien_conocido": [
+    "braquial anterior"
+  ],
+  "explicacion": "Está debajo del bíceps y es el flexor más potente del codo. A diferencia del bíceps, no interviene en el giro del antebrazo.",
+  "origen": [
+    "Mitad inferior de la cara anterior del húmero"
+  ],
+  "insercion": [
+    "Tuberosidad del cúbito y apófisis coronoides"
+  ],
+  "accion": [
+    "Dobla el codo, con la palma en cualquier posición"
+  ],
+  "inervacion": {
+    "nervio": "Nervio musculocutáneo",
+    "raices": "C5-C6"
+  },
+  "articulaciones": [
+    "Codo"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Bíceps braquial",
+      "ficha": "biceps-braquial"
+    },
+    {
+      "nombre": "Braquiorradial"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Tríceps braquial",
+      "ficha": "triceps-braquial"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}

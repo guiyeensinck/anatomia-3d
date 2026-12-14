@@ -1,0 +1,56 @@
+{
+  "id": "multifidos",
+  "tipo": "musculo",
+  "mallas": [
+    "multifidus-lumborum-muscle",
+    "multifidus-thoracis-muscle",
+    "multifidus-colli-muscle"
+  ],
+  "nombre": {
+    "es": "Multífidos",
+    "la": "Musculi multifidi"
+  },
+  "tambien_conocido": [],
+  "explicacion": "Son fascículos cortos y profundos pegados a la columna. Más que mover, sostienen: mantienen estable cada segmento de la espalda.",
+  "origen": [
+    "Sacro",
+    "Apófisis mamilares y transversas de las vértebras"
+  ],
+  "insercion": [
+    "Apófisis espinosas de vértebras ubicadas dos a cuatro niveles más arriba"
+  ],
+  "accion": [
+    "Estabilizan cada vértebra respecto de la siguiente",
+    "Ayudan a enderezar y a rotar la columna"
+  ],
+  "inervacion": {
+    "nervio": "Ramos posteriores de los nervios espinales",
+    "raices": ""
+  },
+  "articulaciones": [
+    "Columna vertebral"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Erector de la columna",
+      "ficha": "erector-de-la-columna"
+    },
+    {
+      "nombre": "Transverso del abdomen",
+      "ficha": "transverso-del-abdomen"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Recto abdominal",
+      "ficha": "recto-abdominal"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "En personas con dolor lumbar crónico es frecuente encontrarlos más finos y con más grasa en su interior.",
+    "lesiones": [
+      "Pérdida de masa asociada al dolor lumbar crónico"
+    ]
+  },
+  "revision": "sin-revisar"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "iliopsoas",
+  "tipo": "musculo",
+  "mallas": [
+    "psoas-major",
+    "iliacus-muscle"
+  ],
+  "nombre": {
+    "es": "Iliopsoas",
+    "la": "Musculus iliopsoas"
+  },
+  "tambien_conocido": [
+    "psoas",
+    "psoas ilíaco"
+  ],
+  "explicacion": "Son dos músculos, el psoas y el ilíaco, que se unen en un solo tendón. Es el flexor más potente de la cadera y el único músculo que conecta la columna con la pierna.",
+  "origen": [
+    "Psoas mayor: cuerpos y apófisis transversas de la última vértebra torácica y de las lumbares",
+    "Ilíaco: fosa ilíaca, en la cara interna de la pelvis"
+  ],
+  "insercion": [
+    "Trocánter menor del fémur"
+  ],
+  "accion": [
+    "Flexiona la cadera levantando el muslo",
+    "Con las piernas fijas, acerca el tronco a los muslos"
+  ],
+  "inervacion": {
+    "nervio": "Psoas mayor: ramos anteriores de los nervios lumbares. Ilíaco: nervio femoral",
+    "raices": "L1-L4"
+  },
+  "articulaciones": [
+    "Cadera",
+    "Columna lumbar"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Recto femoral",
+      "ficha": "recto-femoral"
+    },
+    {
+      "nombre": "Tensor de la fascia lata",
+      "ficha": "tensor-de-la-fascia-lata"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Glúteo mayor",
+      "ficha": "gluteo-mayor"
+    },
+    {
+      "nombre": "Isquiotibiales",
+      "ficha": "biceps-femoral"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Pasa mucho tiempo en posición acortada al estar sentado, y con los años es frecuente sentirlo rígido al extender la cadera.",
+    "lesiones": [
+      "Tendinopatía del iliopsoas, con dolor en la ingle"
+    ]
+  },
+  "revision": "sin-revisar"
+}

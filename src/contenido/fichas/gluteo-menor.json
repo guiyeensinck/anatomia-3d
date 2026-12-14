@@ -1,0 +1,54 @@
+{
+  "id": "gluteo-menor",
+  "tipo": "musculo",
+  "mallas": [
+    "gluteus-minimus-muscle"
+  ],
+  "nombre": {
+    "es": "Glúteo menor",
+    "la": "Musculus gluteus minimus"
+  },
+  "tambien_conocido": [],
+  "explicacion": "Es el más profundo y chico de los tres glúteos. Trabaja siempre junto al glúteo medio.",
+  "origen": [
+    "Cara externa del ilion, entre las líneas glúteas anterior e inferior"
+  ],
+  "insercion": [
+    "Trocánter mayor del fémur, cara anterior"
+  ],
+  "accion": [
+    "Separa el muslo hacia el costado",
+    "Rota el muslo hacia adentro",
+    "Ayuda a estabilizar la pelvis al apoyar una sola pierna"
+  ],
+  "inervacion": {
+    "nervio": "Nervio glúteo superior",
+    "raices": "L4-S1"
+  },
+  "articulaciones": [
+    "Cadera"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Glúteo medio",
+      "ficha": "gluteo-medio"
+    },
+    {
+      "nombre": "Tensor de la fascia lata",
+      "ficha": "tensor-de-la-fascia-lata"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Aductor largo",
+      "ficha": "aductor-largo"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Tendinopatía glútea, junto con el glúteo medio"
+    ]
+  },
+  "revision": "sin-revisar"
+}

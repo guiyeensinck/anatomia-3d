@@ -1,0 +1,65 @@
+{
+  "id": "deltoides",
+  "tipo": "musculo",
+  "mallas": [
+    "clavicular-part-of-deltoid-muscle",
+    "acromial-part-of-deltoid-muscle",
+    "scapular-spinal-part-of-deltoid-muscle"
+  ],
+  "nombre": {
+    "es": "Deltoides",
+    "la": "Musculus deltoideus"
+  },
+  "tambien_conocido": [],
+  "explicacion": "Es el músculo que le da la forma redondeada al hombro. Tiene tres porciones que trabajan juntas para levantar el brazo hacia el costado, hacia adelante o hacia atrás.",
+  "origen": [
+    "Porción anterior: tercio externo de la clavícula",
+    "Porción media: acromion",
+    "Porción posterior: espina de la escápula"
+  ],
+  "insercion": [
+    "Tuberosidad deltoidea, en la cara externa del húmero"
+  ],
+  "accion": [
+    "Separa el brazo del cuerpo (abducción), sobre todo la porción media",
+    "La porción anterior lleva el brazo hacia adelante y lo rota hacia adentro",
+    "La porción posterior lleva el brazo hacia atrás y lo rota hacia afuera"
+  ],
+  "inervacion": {
+    "nervio": "Nervio axilar",
+    "raices": "C5-C6"
+  },
+  "articulaciones": [
+    "Hombro (glenohumeral)"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Supraespinoso",
+      "ficha": "supraespinoso"
+    },
+    {
+      "nombre": "Pectoral mayor, fibras claviculares",
+      "ficha": "pectoral-mayor"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Dorsal ancho",
+      "ficha": "dorsal-ancho"
+    },
+    {
+      "nombre": "Pectoral mayor, fibras esternocostales",
+      "ficha": "pectoral-mayor"
+    },
+    {
+      "nombre": "Redondo mayor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Como todo músculo, pierde masa y fuerza con los años si no se lo entrena. Suele compensar cuando el manguito rotador está débil o lesionado.",
+    "lesiones": [
+      "El dolor en la zona del deltoides muchas veces viene del manguito rotador o de la bursa que está debajo, no del músculo en sí"
+    ]
+  },
+  "revision": "sin-revisar"
+}

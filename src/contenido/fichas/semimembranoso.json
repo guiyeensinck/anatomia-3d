@@ -1,0 +1,65 @@
+{
+  "id": "semimembranoso",
+  "tipo": "musculo",
+  "mallas": [
+    "semimembranosus-muscle"
+  ],
+  "nombre": {
+    "es": "Semimembranoso",
+    "la": "Musculus semimembranosus"
+  },
+  "tambien_conocido": [
+    "isquiotibiales"
+  ],
+  "explicacion": "Es el isquiotibial más profundo de la cara interna del muslo, debajo del semitendinoso.",
+  "origen": [
+    "Tuberosidad isquiática"
+  ],
+  "insercion": [
+    "Cara posterior del cóndilo medial de la tibia"
+  ],
+  "accion": [
+    "Dobla la rodilla",
+    "Extiende la cadera",
+    "Con la rodilla doblada, rota la pierna hacia adentro"
+  ],
+  "inervacion": {
+    "nervio": "Nervio ciático, porción tibial",
+    "raices": "L5-S2"
+  },
+  "articulaciones": [
+    "Cadera",
+    "Rodilla"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Semitendinoso",
+      "ficha": "semitendinoso"
+    },
+    {
+      "nombre": "Bíceps femoral",
+      "ficha": "biceps-femoral"
+    },
+    {
+      "nombre": "Glúteo mayor",
+      "ficha": "gluteo-mayor"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Cuádriceps",
+      "ficha": "recto-femoral"
+    },
+    {
+      "nombre": "Iliopsoas",
+      "ficha": "iliopsoas"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Los isquiotibiales suelen estar acortados en personas que pasan muchas horas sentadas.",
+    "lesiones": [
+      "Desgarro de isquiotibiales"
+    ]
+  },
+  "revision": "sin-revisar"
+}

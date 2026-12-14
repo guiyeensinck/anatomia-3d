@@ -1,0 +1,70 @@
+{
+  "id": "recto-femoral",
+  "tipo": "musculo",
+  "mallas": [
+    "rectus-femoris-muscle"
+  ],
+  "nombre": {
+    "es": "Recto femoral",
+    "la": "Musculus rectus femoris"
+  },
+  "tambien_conocido": [
+    "cuádriceps"
+  ],
+  "explicacion": "Es la parte del cuádriceps que corre por el centro del frente del muslo. Es la única de las cuatro que cruza también la cadera, por eso participa al patear y al subir la rodilla.",
+  "origen": [
+    "Espina ilíaca anteroinferior",
+    "Borde superior del acetábulo"
+  ],
+  "insercion": [
+    "Rótula y, a través del ligamento rotuliano, tuberosidad de la tibia"
+  ],
+  "accion": [
+    "Estira la rodilla",
+    "Flexiona la cadera"
+  ],
+  "inervacion": {
+    "nervio": "Nervio femoral",
+    "raices": "L2-L4"
+  },
+  "articulaciones": [
+    "Cadera",
+    "Rodilla"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Vasto lateral",
+      "ficha": "vasto-lateral"
+    },
+    {
+      "nombre": "Vasto medial",
+      "ficha": "vasto-medial"
+    },
+    {
+      "nombre": "Vasto intermedio",
+      "ficha": "vasto-intermedio"
+    },
+    {
+      "nombre": "Iliopsoas",
+      "ficha": "iliopsoas"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Isquiotibiales",
+      "ficha": "biceps-femoral"
+    },
+    {
+      "nombre": "Glúteo mayor",
+      "ficha": "gluteo-mayor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "El cuádriceps es de los músculos que más fuerza pierden con la edad si no se lo entrena, y eso se nota al subir escaleras o levantarse de una silla.",
+    "lesiones": [
+      "Desgarro en piques o al patear",
+      "Tendinopatía del tendón del cuádriceps o del rotuliano"
+    ]
+  },
+  "revision": "sin-revisar"
+}

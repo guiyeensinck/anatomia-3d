@@ -1,0 +1,76 @@
+{
+  "id": "erector-de-la-columna",
+  "tipo": "musculo",
+  "mallas": [
+    "iliocostalis-lumborum-muscle",
+    "iliocostalis-thoracis-muscle",
+    "iliocostalis-colli-muscle",
+    "longissimus-thoracis-muscle",
+    "longissimus-colli-muscle",
+    "longissimus-capitis-muscle",
+    "spinalis-thoracis-muscle",
+    "spinalis-colli-muscle",
+    "spinalis-capitis-muscle"
+  ],
+  "nombre": {
+    "es": "Erector de la columna",
+    "la": "Musculus erector spinae"
+  },
+  "tambien_conocido": [
+    "erectores espinales",
+    "lumbares"
+  ],
+  "explicacion": "Es un grupo de tres columnas de músculo (iliocostal, longísimo y espinoso) que recorre la espalda a los costados de la columna. Te mantiene erguido y controla el tronco cuando te agachás.",
+  "origen": [
+    "Sacro y cresta ilíaca, por un tendón común",
+    "Apófisis espinosas y transversas de las vértebras lumbares y torácicas"
+  ],
+  "insercion": [
+    "Costillas",
+    "Apófisis transversas y espinosas de vértebras más altas",
+    "Apófisis mastoides del cráneo"
+  ],
+  "accion": [
+    "Los dos lados juntos enderezan la columna y la sostienen al inclinarse hacia adelante",
+    "Un solo lado inclina el tronco hacia ese costado"
+  ],
+  "inervacion": {
+    "nervio": "Ramos posteriores de los nervios espinales",
+    "raices": ""
+  },
+  "articulaciones": [
+    "Columna vertebral"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Multífidos",
+      "ficha": "multifidos"
+    },
+    {
+      "nombre": "Cuadrado lumbar",
+      "ficha": "cuadrado-lumbar"
+    },
+    {
+      "nombre": "Glúteo mayor",
+      "ficha": "gluteo-mayor"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Recto abdominal",
+      "ficha": "recto-abdominal"
+    },
+    {
+      "nombre": "Oblicuos del abdomen",
+      "ficha": "oblicuo-externo"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Tiende a perder resistencia con el sedentarismo. Es de los primeros en quejarse después de estar mucho tiempo sentado o de levantar peso con la espalda redondeada.",
+    "lesiones": [
+      "Lumbalgia inespecífica",
+      "Contracturas y espasmos musculares"
+    ]
+  },
+  "revision": "sin-revisar"
+}

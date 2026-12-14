@@ -1,0 +1,62 @@
+{
+  "id": "biceps-braquial",
+  "tipo": "musculo",
+  "mallas": [
+    "long-head-of-biceps-brachii",
+    "short-head-of-biceps-brachii"
+  ],
+  "nombre": {
+    "es": "Bíceps braquial",
+    "la": "Musculus biceps brachii"
+  },
+  "tambien_conocido": [
+    "bíceps"
+  ],
+  "explicacion": "Es el músculo del frente del brazo, el que se marca al doblar el codo. Tiene dos cabezas que nacen en la escápula y terminan en el antebrazo, por eso actúa sobre el hombro y sobre el codo.",
+  "origen": [
+    "Cabeza larga: tubérculo supraglenoideo de la escápula",
+    "Cabeza corta: apófisis coracoides de la escápula"
+  ],
+  "insercion": [
+    "Tuberosidad del radio",
+    "Fascia del antebrazo, a través de la aponeurosis bicipital"
+  ],
+  "accion": [
+    "Dobla el codo",
+    "Gira el antebrazo dejando la palma hacia arriba (supinación)",
+    "Ayuda a llevar el brazo hacia adelante"
+  ],
+  "inervacion": {
+    "nervio": "Nervio musculocutáneo",
+    "raices": "C5-C6"
+  },
+  "articulaciones": [
+    "Hombro (glenohumeral)",
+    "Codo",
+    "Radiocubital proximal"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Braquial",
+      "ficha": "braquial"
+    },
+    {
+      "nombre": "Braquiorradial"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Tríceps braquial",
+      "ficha": "triceps-braquial"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "El tendón de la cabeza larga pasa por dentro de la articulación del hombro y se desgasta con los años, muchas veces junto con el manguito rotador.",
+    "lesiones": [
+      "Tendinopatía de la cabeza larga, con dolor en el frente del hombro",
+      "Rotura del tendón de la cabeza larga, que deja un bulto en el brazo",
+      "Rotura del tendón distal al levantar algo pesado, más típica en hombres de 40 a 60 años"
+    ]
+  },
+  "revision": "sin-revisar"
+}

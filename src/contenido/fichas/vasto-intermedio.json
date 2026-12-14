@@ -1,0 +1,56 @@
+{
+  "id": "vasto-intermedio",
+  "tipo": "musculo",
+  "mallas": [
+    "vastus-intermedius-muscle"
+  ],
+  "nombre": {
+    "es": "Vasto intermedio",
+    "la": "Musculus vastus intermedius"
+  },
+  "tambien_conocido": [
+    "cuádriceps"
+  ],
+  "explicacion": "Es la porción profunda del cuádriceps. Está pegada al fémur, tapada por el recto femoral.",
+  "origen": [
+    "Caras anterior y lateral del cuerpo del fémur"
+  ],
+  "insercion": [
+    "Rótula y, a través del ligamento rotuliano, tuberosidad de la tibia"
+  ],
+  "accion": [
+    "Estira la rodilla"
+  ],
+  "inervacion": {
+    "nervio": "Nervio femoral",
+    "raices": "L2-L4"
+  },
+  "articulaciones": [
+    "Rodilla"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Recto femoral",
+      "ficha": "recto-femoral"
+    },
+    {
+      "nombre": "Vasto lateral",
+      "ficha": "vasto-lateral"
+    },
+    {
+      "nombre": "Vasto medial",
+      "ficha": "vasto-medial"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Isquiotibiales",
+      "ficha": "biceps-femoral"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}

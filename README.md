@@ -2,7 +2,7 @@
 
 Web app para explorar en 3D el sistema musculoesquelético de un hombre adulto, marcar las zonas a trabajar y obtener ejercicios. Todo en español, sin backend: el estado del usuario vive en `localStorage`.
 
-**Estado:** Fase 2 (visor). Siguen: fichas anatómicas, mapa corporal y ejercicios.
+**Estado:** Fase 3 (fichas anatómicas, primeras 40). Siguen: mapa corporal y ejercicios.
 
 El visor permite rotar, acercar y mover el modelo con mouse o gestos táctiles, encender y transparentar capas, tocar una estructura para ver qué es, aislarla, ocultarla o ver sus vecinas, buscar por nombre y filtrar por región.
 
@@ -48,6 +48,14 @@ El pipeline (`scripts/blender/exportar.py`) toma las colecciones de huesos, arti
 | `inserciones.glb` | áreas de origen e inserción sobre el hueso | 0,9 MB | 99 k |
 | `manifest.json` | 2.060 estructuras: ID, capa, región, lado, nombres | 1,2 MB | |
 
+## Fichas anatómicas
+
+Cada músculo con ficha tiene un JSON en `src/contenido/fichas/`. El esquema y las reglas de carga están en `CLAUDE.md`. Lo que falta completar o revisar está en `PENDIENTES.md`.
+
+```bash
+npm run validar    # valida las fichas contra el modelo y actualiza PENDIENTES.md
+```
+
 ## Verificación visual
 
 ```bash
@@ -64,7 +72,8 @@ public/draco/        decodificador Draco, servido localmente
 scripts/             descarga del modelo, exportación y capturas
 scripts/blender/     scripts de Python que corren dentro de Blender
 source/              modelo fuente descargado (ignorado por git)
-src/datos/           tipos y catálogos (capas, regiones, colores)
+src/contenido/fichas/ fichas anatómicas, un JSON por estructura
+src/datos/           tipos y catálogos (capas, regiones, colores) y carga de fichas
 src/estado/          estado del visor (zustand; las capas se guardan en localStorage)
 src/visor/           escena 3D: carga de GLB, mallas agrupadas por capa, cámara
 src/ui/              buscador, regiones, capas, ficha, créditos

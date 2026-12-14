@@ -1,0 +1,57 @@
+{
+  "id": "vasto-medial",
+  "tipo": "musculo",
+  "mallas": [
+    "vastus-medialis-muscle"
+  ],
+  "nombre": {
+    "es": "Vasto medial",
+    "la": "Musculus vastus medialis"
+  },
+  "tambien_conocido": [
+    "cuádriceps"
+  ],
+  "explicacion": "Es la porción del cuádriceps que forma la \"gota\" en la cara interna del muslo, justo arriba de la rodilla.",
+  "origen": [
+    "Línea intertrocantérea y labio medial de la línea áspera del fémur"
+  ],
+  "insercion": [
+    "Rótula y, a través del ligamento rotuliano, tuberosidad de la tibia"
+  ],
+  "accion": [
+    "Estira la rodilla",
+    "Sus fibras más bajas ayudan a mantener la rótula alineada"
+  ],
+  "inervacion": {
+    "nervio": "Nervio femoral",
+    "raices": "L2-L4"
+  },
+  "articulaciones": [
+    "Rodilla"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Recto femoral",
+      "ficha": "recto-femoral"
+    },
+    {
+      "nombre": "Vasto lateral",
+      "ficha": "vasto-lateral"
+    },
+    {
+      "nombre": "Vasto intermedio",
+      "ficha": "vasto-intermedio"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Isquiotibiales",
+      "ficha": "biceps-femoral"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Tiende a perder volumen rápido después de una lesión o de un período de dolor de rodilla.",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}

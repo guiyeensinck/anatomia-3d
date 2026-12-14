@@ -1,6 +1,7 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { CAPAS, type Capa, type Estructura, type Region } from '../datos/tipos'
+import { FICHAS, grupoDe, mallasDeFicha } from '../datos/fichas'
 
 export type EstadoCapa = { visible: boolean; opacidad: number }
 type Caja = { centro: [number, number, number]; tamano: [number, number, number] }
@@ -19,6 +20,7 @@ type Estado = {
   opacidadCapa: (capa: Capa, opacidad: number) => void
   seleccionar: (id: string | null) => void
   irA: (id: string) => void
+  irAFicha: (fichaId: string, lado?: '_l' | '_r') => void
   centrar: (id: string) => void
   aislar: (id: string) => void
   mostrarVecinos: (id: string) => void
@@ -103,31 +105,48 @@ export const useVisor = create<Estado>()(
           ocultas: sinOculta,
           aislado: aislado && !aislado.has(id) ? null : aislado,
           region: region && regionDe(e, manifest) !== region ? null : region,
-          enfoque: { centro: e.centro, tamano: e.tamano, n: ++n },
+          enfoque: { ...cajaDe(grupoDe(id, manifest).map((i) => manifest.get(i)!)), n: ++n },
         })
       },
 
+      irAFicha: (fichaId, lado = '_r') => {
+        const { manifest, irA } = get()
+        const f = FICHAS.get(fichaId)
+        if (!f || !manifest) return
+        const ids = mallasDeFicha(f, manifest, lado)
+        const sinLado = mallasDeFicha(f, manifest, '')
+        const primera = ids[0] ?? sinLado[0]
+        if (primera) irA(primera)
+      },
+
+      // Aislar, ocultar y centrar actúan sobre la estructura completa (todas sus mallas del mismo lado).
       centrar: (id) => {
-        const e = get().manifest?.get(id)
-        if (e) set({ enfoque: { centro: e.centro, tamano: e.tamano, n: ++n } })
+        const { manifest } = get()
+        if (manifest?.has(id)) set({ enfoque: { ...cajaDe(grupoDe(id, manifest).map((i) => manifest.get(i)!)), n: ++n } })
       },
 
       aislar: (id) => {
-        const e = get().manifest?.get(id)
-        if (e) set({ aislado: new Set([id]), enfoque: { centro: e.centro, tamano: e.tamano, n: ++n } })
+        const { manifest } = get()
+        if (!manifest?.has(id)) return
+        const ids = grupoDe(id, manifest)
+        set({ aislado: new Set(ids), enfoque: { ...cajaDe(ids.map((i) => manifest.get(i)!)), n: ++n } })
       },
 
       mostrarVecinos: (id) => {
         const { manifest } = get()
         const e = manifest?.get(id)
         if (!e || !manifest) return
-        const ids = [id, ...vecinosDe(e, manifest)]
+        const grupo = grupoDe(id, manifest)
+        const ids = [...new Set([...grupo, ...grupo.flatMap((g) => vecinosDe(manifest.get(g)!, manifest))])]
         const caja = cajaDe(ids.map((i) => manifest.get(i)!).filter((o) => o.capa !== 'fascias'))
         set({ aislado: new Set(ids), enfoque: { ...caja, n: ++n } })
       },
 
       ocultar: (id) =>
-        set((s) => ({ ocultas: new Set(s.ocultas).add(id), seleccion: s.seleccion === id ? null : s.seleccion })),
+        set((s) => {
+          const ids = s.manifest ? grupoDe(id, s.manifest) : [id]
+          return { ocultas: new Set([...s.ocultas, ...ids]), seleccion: ids.includes(s.seleccion ?? '') ? null : s.seleccion }
+        }),
 
       mostrarTodo: () => set({ ocultas: new Set(), aislado: null }),
 

@@ -1,0 +1,59 @@
+{
+  "id": "triceps-braquial",
+  "tipo": "musculo",
+  "mallas": [
+    "long-head-of-triceps-brachii",
+    "lateral-head-of-triceps-brachii",
+    "medial-head-of-triceps-brachii"
+  ],
+  "nombre": {
+    "es": "Tríceps braquial",
+    "la": "Musculus triceps brachii"
+  },
+  "tambien_conocido": [
+    "tríceps"
+  ],
+  "explicacion": "Ocupa toda la parte de atrás del brazo. Es el músculo que estira el codo y trabaja cada vez que empujás algo o te levantás apoyando las manos.",
+  "origen": [
+    "Cabeza larga: tubérculo infraglenoideo de la escápula",
+    "Cabeza lateral: cara posterior del húmero, por encima del surco del nervio radial",
+    "Cabeza medial: cara posterior del húmero, por debajo del surco del nervio radial"
+  ],
+  "insercion": [
+    "Olécranon del cúbito"
+  ],
+  "accion": [
+    "Estira el codo",
+    "La cabeza larga ayuda a llevar el brazo hacia atrás y a acercarlo al cuerpo"
+  ],
+  "inervacion": {
+    "nervio": "Nervio radial",
+    "raices": "C6-C8"
+  },
+  "articulaciones": [
+    "Codo",
+    "Hombro (glenohumeral), solo la cabeza larga"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Ancóneo"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Bíceps braquial",
+      "ficha": "biceps-braquial"
+    },
+    {
+      "nombre": "Braquial",
+      "ficha": "braquial"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Tendinopatía en la inserción del codo, poco frecuente"
+    ]
+  },
+  "revision": "sin-revisar"
+}

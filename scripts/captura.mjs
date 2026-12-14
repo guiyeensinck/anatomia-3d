@@ -55,13 +55,22 @@ for (const { nombre, ...opciones } of perfiles) {
   await page.getByRole('button', { name: 'Mostrar todo' }).click()
 
   // Buscador
-  await page.getByPlaceholder('Buscar músculo, hueso…').fill('biceps braquial')
+  await page.getByPlaceholder('Buscar músculo, hueso…').fill('biceps')
   await page.waitForTimeout(300)
   await foto('5-busqueda')
   await page.getByRole('option').first().click()
   await page.waitForTimeout(900)
   console.log(`[${nombre}] búsqueda: ${await page.locator('section[aria-label="Estructura elegida"] h2').textContent().catch(() => 'SIN RESULTADO')}`)
   await foto('6-resultado')
+  if (movil) {
+    await page.getByRole('button', { name: 'Ver ficha completa' }).click()
+    await page.waitForTimeout(400)
+    await foto('6b-ficha-completa')
+    await page.getByRole('button', { name: 'Tríceps braquial' }).click()
+    await page.waitForTimeout(900)
+    console.log(`[${nombre}] antagonista: ${await page.locator('section[aria-label="Estructura elegida"] h2').textContent()}`)
+    await foto('6c-antagonista')
+  }
   await page.getByRole('button', { name: 'Cerrar', exact: true }).click()
 
   // Región + capas con transparencia

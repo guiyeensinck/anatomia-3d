@@ -1,0 +1,57 @@
+{
+  "id": "supraespinoso",
+  "tipo": "musculo",
+  "mallas": [
+    "supraspinatus-muscle"
+  ],
+  "nombre": {
+    "es": "Supraespinoso",
+    "la": "Musculus supraspinatus"
+  },
+  "tambien_conocido": [
+    "manguito rotador"
+  ],
+  "explicacion": "Es uno de los cuatro músculos del manguito rotador. Pasa por un espacio estrecho debajo del acromion y ayuda a arrancar el movimiento de levantar el brazo.",
+  "origen": [
+    "Fosa supraespinosa de la escápula"
+  ],
+  "insercion": [
+    "Tubérculo mayor del húmero, carilla superior"
+  ],
+  "accion": [
+    "Inicia la separación del brazo (primeros grados de abducción)",
+    "Mantiene la cabeza del húmero centrada en la articulación"
+  ],
+  "inervacion": {
+    "nervio": "Nervio supraescapular",
+    "raices": "C5-C6"
+  },
+  "articulaciones": [
+    "Hombro (glenohumeral)"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Deltoides",
+      "ficha": "deltoides"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Dorsal ancho",
+      "ficha": "dorsal-ancho"
+    },
+    {
+      "nombre": "Pectoral mayor",
+      "ficha": "pectoral-mayor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Su tendón es el que más se desgasta del manguito rotador. Las roturas por desgaste son más frecuentes a medida que pasan los años y muchas no dan síntomas.",
+    "lesiones": [
+      "Tendinopatía del manguito rotador",
+      "Rotura parcial o completa del tendón",
+      "Dolor al levantar el brazo por encima del hombro (pinzamiento subacromial)"
+    ]
+  },
+  "revision": "sin-revisar"
+}

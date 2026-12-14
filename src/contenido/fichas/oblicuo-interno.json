@@ -1,0 +1,56 @@
+{
+  "id": "oblicuo-interno",
+  "tipo": "musculo",
+  "mallas": [
+    "internal-abdominal-oblique-muscle"
+  ],
+  "nombre": {
+    "es": "Oblicuo interno del abdomen",
+    "la": "Musculus obliquus internus abdominis"
+  },
+  "tambien_conocido": [
+    "oblicuos"
+  ],
+  "explicacion": "Está debajo del oblicuo externo, con las fibras cruzadas en la dirección opuesta. Los dos oblicuos trabajan en pareja para girar el tronco.",
+  "origen": [
+    "Fascia toracolumbar",
+    "Cresta ilíaca",
+    "Ligamento inguinal"
+  ],
+  "insercion": [
+    "Últimas tres o cuatro costillas",
+    "Línea alba y pubis, a través de una aponeurosis"
+  ],
+  "accion": [
+    "Un solo lado rota e inclina el tronco hacia su mismo lado",
+    "Los dos lados juntos flexionan el tronco y comprimen el abdomen"
+  ],
+  "inervacion": {
+    "nervio": "Nervios toracoabdominales, subcostal, iliohipogástrico e ilioinguinal",
+    "raices": "T7-L1"
+  },
+  "articulaciones": [
+    "Columna lumbar"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Oblicuo externo del lado contrario",
+      "ficha": "oblicuo-externo"
+    },
+    {
+      "nombre": "Transverso del abdomen",
+      "ficha": "transverso-del-abdomen"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Erector de la columna",
+      "ficha": "erector-de-la-columna"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}

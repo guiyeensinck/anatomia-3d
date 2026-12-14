@@ -1,0 +1,62 @@
+{
+  "id": "subescapular",
+  "tipo": "musculo",
+  "mallas": [
+    "subscapularis-muscle"
+  ],
+  "nombre": {
+    "es": "Subescapular",
+    "la": "Musculus subscapularis"
+  },
+  "tambien_conocido": [
+    "manguito rotador"
+  ],
+  "explicacion": "Es el músculo más grande y fuerte del manguito rotador. Está escondido entre la escápula y las costillas, y gira el brazo hacia adentro.",
+  "origen": [
+    "Fosa subescapular, en la cara anterior de la escápula"
+  ],
+  "insercion": [
+    "Tubérculo menor del húmero"
+  ],
+  "accion": [
+    "Rota el brazo hacia adentro",
+    "Estabiliza la cabeza del húmero por delante"
+  ],
+  "inervacion": {
+    "nervio": "Nervios subescapulares superior e inferior",
+    "raices": "C5-C6"
+  },
+  "articulaciones": [
+    "Hombro (glenohumeral)"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Pectoral mayor",
+      "ficha": "pectoral-mayor"
+    },
+    {
+      "nombre": "Dorsal ancho",
+      "ficha": "dorsal-ancho"
+    },
+    {
+      "nombre": "Redondo mayor"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Infraespinoso",
+      "ficha": "infraespinoso"
+    },
+    {
+      "nombre": "Redondo menor",
+      "ficha": "redondo-menor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Tendinopatía o rotura, menos frecuente que la del supraespinoso"
+    ]
+  },
+  "revision": "sin-revisar"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gluteo-medio",
+  "tipo": "musculo",
+  "mallas": [
+    "gluteus-medius-muscle"
+  ],
+  "nombre": {
+    "es": "Glúteo medio",
+    "la": "Musculus gluteus medius"
+  },
+  "tambien_conocido": [],
+  "explicacion": "Está en el costado de la cadera, en parte tapado por el glúteo mayor. Es el principal estabilizador de la pelvis al caminar y al correr.",
+  "origen": [
+    "Cara externa del ilion, entre las líneas glúteas anterior y posterior"
+  ],
+  "insercion": [
+    "Trocánter mayor del fémur, cara lateral"
+  ],
+  "accion": [
+    "Separa el muslo hacia el costado",
+    "Mantiene la pelvis nivelada cuando apoyás una sola pierna, como en cada paso al caminar"
+  ],
+  "inervacion": {
+    "nervio": "Nervio glúteo superior",
+    "raices": "L4-S1"
+  },
+  "articulaciones": [
+    "Cadera"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Glúteo menor",
+      "ficha": "gluteo-menor"
+    },
+    {
+      "nombre": "Tensor de la fascia lata",
+      "ficha": "tensor-de-la-fascia-lata"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Aductor largo",
+      "ficha": "aductor-largo"
+    },
+    {
+      "nombre": "Aductor mayor",
+      "ficha": "aductor-mayor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Sus tendones se desgastan con los años. La debilidad de este músculo hace que la cadera caiga hacia el lado contrario al caminar.",
+    "lesiones": [
+      "Tendinopatía glútea, con dolor en el costado de la cadera",
+      "Dolor al dormir de costado sobre ese lado"
+    ]
+  },
+  "revision": "sin-revisar"
+}

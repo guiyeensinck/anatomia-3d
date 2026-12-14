@@ -1,0 +1,65 @@
+{
+  "id": "semitendinoso",
+  "tipo": "musculo",
+  "mallas": [
+    "semitendinosus-muscle"
+  ],
+  "nombre": {
+    "es": "Semitendinoso",
+    "la": "Musculus semitendinosus"
+  },
+  "tambien_conocido": [
+    "isquiotibiales"
+  ],
+  "explicacion": "Es uno de los dos isquiotibiales de la cara interna del muslo. Su mitad inferior es un tendón largo y fino, de ahí el nombre.",
+  "origen": [
+    "Tuberosidad isquiática"
+  ],
+  "insercion": [
+    "Cara interna de la parte alta de la tibia, en la pata de ganso"
+  ],
+  "accion": [
+    "Dobla la rodilla",
+    "Extiende la cadera",
+    "Con la rodilla doblada, rota la pierna hacia adentro"
+  ],
+  "inervacion": {
+    "nervio": "Nervio ciático, porción tibial",
+    "raices": "L5-S2"
+  },
+  "articulaciones": [
+    "Cadera",
+    "Rodilla"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Semimembranoso",
+      "ficha": "semimembranoso"
+    },
+    {
+      "nombre": "Bíceps femoral",
+      "ficha": "biceps-femoral"
+    },
+    {
+      "nombre": "Glúteo mayor",
+      "ficha": "gluteo-mayor"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Cuádriceps",
+      "ficha": "recto-femoral"
+    },
+    {
+      "nombre": "Iliopsoas",
+      "ficha": "iliopsoas"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Los isquiotibiales suelen estar acortados en personas que pasan muchas horas sentadas.",
+    "lesiones": [
+      "Desgarro de isquiotibiales"
+    ]
+  },
+  "revision": "sin-revisar"
+}
