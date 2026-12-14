@@ -2,7 +2,9 @@
 
 Web app para explorar en 3D el sistema musculoesquelético de un hombre adulto, marcar las zonas a trabajar y obtener ejercicios. Todo en español, sin backend: el estado del usuario vive en `localStorage`.
 
-**Estado:** Fase 1 (modelo 3D y escena de prueba). Siguen: visor, fichas anatómicas, mapa corporal y ejercicios.
+**Estado:** Fase 2 (visor). Siguen: fichas anatómicas, mapa corporal y ejercicios.
+
+El visor permite rotar, acercar y mover el modelo con mouse o gestos táctiles, encender y transparentar capas, tocar una estructura para ver qué es, aislarla, ocultarla o ver sus vecinas, buscar por nombre y filtrar por región.
 
 ## Correr en local
 
@@ -40,7 +42,7 @@ El pipeline (`scripts/blender/exportar.py`) toma las colecciones de huesos, arti
 CHROMIUM="/ruta/a/chromium" node scripts/captura.mjs http://localhost:5180/ ./capturas
 ```
 
-Abre la app en 390 px (celular) y en desktop, guarda capturas e informa errores de consola.
+Recorre la app en 390 px (celular) y en desktop: selección, vecinos, aislar, buscador, región, capas y créditos. Guarda capturas e informa errores de consola y llamadas de dibujo. Sale con error si algo falla.
 
 ## Estructura de carpetas
 
@@ -50,7 +52,10 @@ public/draco/        decodificador Draco, servido localmente
 scripts/             descarga del modelo, exportación y capturas
 scripts/blender/     scripts de Python que corren dentro de Blender
 source/              modelo fuente descargado (ignorado por git)
-src/                 app (Vite + React + TypeScript + React Three Fiber + Tailwind)
+src/datos/           tipos y catálogos (capas, regiones, colores)
+src/estado/          estado del visor (zustand; las capas se guardan en localStorage)
+src/visor/           escena 3D: carga de GLB, mallas agrupadas por capa, cámara
+src/ui/              buscador, regiones, capas, ficha, créditos
 ```
 
 ## Créditos y licencia
@@ -64,5 +69,7 @@ El modelo 3D es una obra derivada de:
 Cambios respecto del original: se extrajo solo el sistema musculoesquelético, se aplicaron los modificadores, se redujo la cantidad de polígonos, se reemplazaron los materiales y se convirtió a GLB.
 
 Los archivos de `public/modelo/` se distribuyen bajo **CC BY-SA 4.0**, igual que el modelo original. Este repositorio es público para cumplir con el pedido de los autores de Z-Anatomy de compartir el modelo modificado y el código de la app que lo integra.
+
+El código de la app está bajo licencia MIT (ver `LICENSE`).
 
 Esta app es educativa y no reemplaza la consulta con un profesional de la salud.

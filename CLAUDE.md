@@ -45,6 +45,21 @@ El nombre del nodo en el GLB es el ID estable de la estructura y la clave para f
 
 La capa `tendones` del visor incluye las mallas con capa `tendones` y además las mallas hijas con material `m_tendon` de cualquier músculo.
 
+## Visor
+
+- `src/visor/Modelo.tsx` junta todas las mallas en un `BatchedMesh` por capa: una llamada de dibujo por capa en vez de una por estructura (7 en vez de 1.100). No volver a renderizar una malla por estructura.
+- Visibilidad y color por estructura se cambian con `setVisibleAt` y `setColorAt` sobre la instancia. La opacidad es por capa (material del lote). Los colores del mapa corporal (Fase 4) y de los ejercicios (Fase 5) tienen que entrar por ese mismo efecto.
+- Los lotes se construyen una vez y no se liberan (`construidos`): hacerlo al desmontar rompe con StrictMode.
+- El `Canvas` usa `frameloop="demand"`: después de cambiar algo de la escena fuera de React hay que llamar a `invalidate()`.
+- Una capa con opacidad menor a 0,5 no recibe toques: se toca lo que está detrás.
+- `inserciones.glb` se descarga recién cuando se enciende su capa.
+- Estado en `src/estado/store.ts` (zustand). Solo la configuración de capas persiste, bajo la clave `anatomia-3d:visor`. Todas las claves de `localStorage` llevan el prefijo `anatomia-3d:`.
+- Layout: en celular, barra superior + paneles inferiores; desde 1024 px, panel fijo a la izquierda y ficha a la derecha (`useEsEscritorio`). Objetivos táctiles de 44 px o más.
+
+## Deploy
+
+Railway Websites (CDN estático, sin contenedor). Cada push a `main` despliega solo. Ver README.
+
 ## Pendiente de documentar en próximas fases
 
 Esquema de los JSON de fichas anatómicas (Fase 3) y de ejercicios, y cómo sumar un ejercicio (Fase 5).
