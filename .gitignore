@@ -1,0 +1,12 @@
+# Fuentes del modelo: se bajan con scripts/descargar-modelo.sh
+source/
+*.blend
+*.blend1
+
+node_modules/
+dist/
+.DS_Store
+*.local
+.env*
+*.tsbuildinfo
+capturas/

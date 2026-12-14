@@ -1,0 +1,68 @@
+# Anatomía 3D
+
+Web app para explorar en 3D el sistema musculoesquelético de un hombre adulto, marcar las zonas a trabajar y obtener ejercicios. Todo en español, sin backend: el estado del usuario vive en `localStorage`.
+
+**Estado:** Fase 1 (modelo 3D y escena de prueba). Siguen: visor, fichas anatómicas, mapa corporal y ejercicios.
+
+## Correr en local
+
+```bash
+npm install
+npm run dev        # http://localhost:5180 (también accesible desde el celular en la misma red)
+npm run build      # build estático en dist/
+```
+
+Requiere Node 22 o superior. Los GLB ya están en el repo: no hace falta Blender para correr la app.
+
+## Regenerar los GLB
+
+Los archivos fuente del modelo no están en el repo. Para regenerar `public/modelo/`:
+
+```bash
+brew install --cask blender     # probado con Blender 5.3
+npm run modelo:descargar        # baja Z-Anatomy (fijado a un commit) a source/
+npm run modelo:exportar         # escribe public/modelo/*.glb y manifest.json
+```
+
+El pipeline (`scripts/blender/exportar.py`) toma las colecciones de huesos, articulaciones, músculos e inserciones musculares, aplica los modificadores, reduce polígonos según un presupuesto por capa y exporta con compresión Draco. Cada estructura es una malla separada cuyo nombre es su ID estable.
+
+| Archivo | Contenido | Peso | Triángulos |
+|---|---|---|---|
+| `huesos.glb` | huesos y cartílagos | 1,6 MB | 414 k |
+| `articulaciones.glb` | ligamentos, cápsulas, discos, meniscos | 1,0 MB | 202 k |
+| `musculos.glb` | músculos, tendones, fascias, bursas, vainas | 3,0 MB | 719 k |
+| `inserciones.glb` | áreas de origen e inserción sobre el hueso | 0,9 MB | 99 k |
+| `manifest.json` | 2.060 estructuras: ID, capa, región, lado, nombres | 1,2 MB | |
+
+## Verificación visual
+
+```bash
+CHROMIUM="/ruta/a/chromium" node scripts/captura.mjs http://localhost:5180/ ./capturas
+```
+
+Abre la app en 390 px (celular) y en desktop, guarda capturas e informa errores de consola.
+
+## Estructura de carpetas
+
+```
+public/modelo/       GLB finales y manifest.json (generados; sí van al repo)
+public/draco/        decodificador Draco, servido localmente
+scripts/             descarga del modelo, exportación y capturas
+scripts/blender/     scripts de Python que corren dentro de Blender
+source/              modelo fuente descargado (ignorado por git)
+src/                 app (Vite + React + TypeScript + React Three Fiber + Tailwind)
+```
+
+## Créditos y licencia
+
+El modelo 3D es una obra derivada de:
+
+- **Z-Anatomy**, el atlas libre de anatomía en 3D. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Gauthier Kervyn y colaboradores. <https://github.com/Z-Anatomy/Models-of-human-anatomy>
+- **BodyParts3D**, © The Database Center for Life Science, licensed under [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). <https://dbarchive.biosciencedbc.jp/en/bodyparts3d/>
+- Nombres en español y latín: tabla TA2 de Z-Anatomy (traducción al español de Carlos Torres Villar).
+
+Cambios respecto del original: se extrajo solo el sistema musculoesquelético, se aplicaron los modificadores, se redujo la cantidad de polígonos, se reemplazaron los materiales y se convirtió a GLB.
+
+Los archivos de `public/modelo/` se distribuyen bajo **CC BY-SA 4.0**, igual que el modelo original. Este repositorio es público para cumplir con el pedido de los autores de Z-Anatomy de compartir el modelo modificado y el código de la app que lo integra.
+
+Esta app es educativa y no reemplaza la consulta con un profesional de la salud.
