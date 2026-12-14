@@ -1,0 +1,64 @@
+{
+  "id": "infraespinoso",
+  "tipo": "musculo",
+  "mallas": [
+    "infraspinatus-muscle"
+  ],
+  "nombre": {
+    "es": "Infraespinoso",
+    "la": "Musculus infraspinatus"
+  },
+  "tambien_conocido": [
+    "manguito rotador"
+  ],
+  "explicacion": "Forma parte del manguito rotador y cubre la cara posterior de la escápula. Es el principal encargado de girar el brazo hacia afuera.",
+  "origen": [
+    "Fosa infraespinosa de la escápula"
+  ],
+  "insercion": [
+    "Tubérculo mayor del húmero, carilla media"
+  ],
+  "accion": [
+    "Rota el brazo hacia afuera",
+    "Estabiliza la cabeza del húmero en la articulación"
+  ],
+  "inervacion": {
+    "nervio": "Nervio supraescapular",
+    "raices": "C5-C6"
+  },
+  "articulaciones": [
+    "Hombro (glenohumeral)"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Redondo menor",
+      "ficha": "redondo-menor"
+    },
+    {
+      "nombre": "Deltoides, porción posterior",
+      "ficha": "deltoides"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Subescapular",
+      "ficha": "subescapular"
+    },
+    {
+      "nombre": "Pectoral mayor",
+      "ficha": "pectoral-mayor"
+    },
+    {
+      "nombre": "Dorsal ancho",
+      "ficha": "dorsal-ancho"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Con los años puede desgastarse junto con el supraespinoso. Suele estar débil en personas que pasan mucho tiempo con los hombros hacia adelante.",
+    "lesiones": [
+      "Tendinopatía del manguito rotador",
+      "Roturas que acompañan a las del supraespinoso"
+    ]
+  },
+  "revision": "sin-revisar"
+}

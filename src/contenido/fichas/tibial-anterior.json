@@ -1,0 +1,57 @@
+{
+  "id": "tibial-anterior",
+  "tipo": "musculo",
+  "mallas": [
+    "tibialis-anterior-muscle"
+  ],
+  "nombre": {
+    "es": "Tibial anterior",
+    "la": "Musculus tibialis anterior"
+  },
+  "tambien_conocido": [],
+  "explicacion": "Es el músculo que se palpa al costado de la canilla. Levanta la punta del pie en cada paso para que no roce el suelo y frena el pie cuando el talón apoya.",
+  "origen": [
+    "Cóndilo lateral y mitad superior de la cara externa de la tibia",
+    "Membrana interósea"
+  ],
+  "insercion": [
+    "Cuneiforme medial y base del primer metatarsiano"
+  ],
+  "accion": [
+    "Levanta la punta del pie (flexión dorsal del tobillo)",
+    "Gira la planta del pie hacia adentro (inversión)"
+  ],
+  "inervacion": {
+    "nervio": "Nervio fibular profundo",
+    "raices": "L4-L5"
+  },
+  "articulaciones": [
+    "Tobillo",
+    "Articulaciones del pie"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Extensor largo de los dedos"
+    },
+    {
+      "nombre": "Extensor largo del dedo gordo"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Gastrocnemio",
+      "ficha": "gastrocnemio"
+    },
+    {
+      "nombre": "Sóleo",
+      "ficha": "soleo"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Dolor en el frente de la pierna al aumentar de golpe la caminata o la carrera"
+    ]
+  },
+  "revision": "sin-revisar"
+}

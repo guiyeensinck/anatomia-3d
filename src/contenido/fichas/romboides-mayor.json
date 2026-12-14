@@ -1,0 +1,60 @@
+{
+  "id": "romboides-mayor",
+  "tipo": "musculo",
+  "mallas": [
+    "rhomboid-major-muscle"
+  ],
+  "nombre": {
+    "es": "Romboides mayor",
+    "la": "Musculus rhomboideus major"
+  },
+  "tambien_conocido": [
+    "romboides"
+  ],
+  "explicacion": "Está entre la columna y la escápula, debajo del trapecio. Tira de la escápula hacia atrás y ayuda a mantener los hombros en su lugar.",
+  "origen": [
+    "Apófisis espinosas de la segunda a la quinta vértebra torácica"
+  ],
+  "insercion": [
+    "Borde medial de la escápula, por debajo de la espina"
+  ],
+  "accion": [
+    "Junta las escápulas llevándolas hacia la columna",
+    "Eleva la escápula y la gira hacia abajo"
+  ],
+  "inervacion": {
+    "nervio": "Nervio dorsal de la escápula",
+    "raices": "C4-C5"
+  },
+  "articulaciones": [
+    "Unión entre la escápula y el tórax (escapulotorácica)"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Trapecio, fibras medias",
+      "ficha": "trapecio"
+    },
+    {
+      "nombre": "Romboides menor"
+    },
+    {
+      "nombre": "Elevador de la escápula",
+      "ficha": "elevador-de-la-escapula"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Serrato anterior",
+      "ficha": "serrato-anterior"
+    },
+    {
+      "nombre": "Pectoral menor",
+      "ficha": "pectoral-menor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Suele estar débil y estirado en personas con la espalda alta encorvada.",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}

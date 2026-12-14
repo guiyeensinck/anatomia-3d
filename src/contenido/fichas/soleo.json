@@ -1,0 +1,53 @@
+{
+  "id": "soleo",
+  "tipo": "musculo",
+  "mallas": [
+    "soleus-muscle"
+  ],
+  "nombre": {
+    "es": "Sóleo",
+    "la": "Musculus soleus"
+  },
+  "tambien_conocido": [
+    "pantorrilla"
+  ],
+  "explicacion": "Es un músculo ancho y plano que está debajo del gastrocnemio. No cruza la rodilla, así que es el que más trabaja cuando empujás con el pie teniendo la rodilla doblada.",
+  "origen": [
+    "Cabeza y parte alta del peroné",
+    "Línea del sóleo y borde medial de la tibia"
+  ],
+  "insercion": [
+    "Calcáneo, a través del tendón calcáneo (de Aquiles)"
+  ],
+  "accion": [
+    "Pone el pie en punta (flexión plantar del tobillo)",
+    "Sostiene la pierna sobre el pie al estar parado"
+  ],
+  "inervacion": {
+    "nervio": "Nervio tibial",
+    "raices": "S1-S2"
+  },
+  "articulaciones": [
+    "Tobillo"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Gastrocnemio",
+      "ficha": "gastrocnemio"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Tibial anterior",
+      "ficha": "tibial-anterior"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "El tendón de Aquiles pierde elasticidad con la edad.",
+    "lesiones": [
+      "Desgarro del sóleo, que suele dar un dolor más sordo y profundo que el del gastrocnemio",
+      "Tendinopatía del tendón de Aquiles"
+    ]
+  },
+  "revision": "sin-revisar"
+}

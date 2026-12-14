@@ -1,0 +1,58 @@
+{
+  "id": "serrato-anterior",
+  "tipo": "musculo",
+  "mallas": [
+    "serratus-anterior-muscle"
+  ],
+  "nombre": {
+    "es": "Serrato anterior",
+    "la": "Musculus serratus anterior"
+  },
+  "tambien_conocido": [],
+  "explicacion": "Tiene forma de serrucho y abraza el costado del tórax. Es clave para que la escápula acompañe al brazo cuando lo levantás.",
+  "origen": [
+    "Cara externa de las primeras ocho o nueve costillas"
+  ],
+  "insercion": [
+    "Borde medial de la escápula, por su cara anterior"
+  ],
+  "accion": [
+    "Lleva la escápula hacia adelante, como al dar un golpe de puño",
+    "Gira la escápula hacia arriba para poder levantar el brazo por encima del hombro",
+    "Mantiene la escápula pegada a las costillas"
+  ],
+  "inervacion": {
+    "nervio": "Nervio torácico largo",
+    "raices": "C5-C7"
+  },
+  "articulaciones": [
+    "Unión entre la escápula y el tórax (escapulotorácica)"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Pectoral menor",
+      "ficha": "pectoral-menor"
+    },
+    {
+      "nombre": "Trapecio, fibras superiores e inferiores",
+      "ficha": "trapecio"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Romboides mayor",
+      "ficha": "romboides-mayor"
+    },
+    {
+      "nombre": "Trapecio, fibras medias",
+      "ficha": "trapecio"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Cuando está débil, el borde de la escápula se despega de las costillas (escápula alada)"
+    ]
+  },
+  "revision": "sin-revisar"
+}

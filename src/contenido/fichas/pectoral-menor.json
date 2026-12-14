@@ -1,0 +1,51 @@
+{
+  "id": "pectoral-menor",
+  "tipo": "musculo",
+  "mallas": [
+    "pectoralis-minor-muscle"
+  ],
+  "nombre": {
+    "es": "Pectoral menor",
+    "la": "Musculus pectoralis minor"
+  },
+  "tambien_conocido": [],
+  "explicacion": "Es un músculo chico que queda tapado por el pectoral mayor. Une las costillas con la escápula y la inclina hacia adelante.",
+  "origen": [
+    "Costillas tercera a quinta, cerca de sus cartílagos"
+  ],
+  "insercion": [
+    "Apófisis coracoides de la escápula"
+  ],
+  "accion": [
+    "Lleva la escápula hacia adelante y hacia abajo",
+    "Ayuda a elevar las costillas en la inspiración forzada"
+  ],
+  "inervacion": {
+    "nervio": "Nervio pectoral medial",
+    "raices": "C8-T1"
+  },
+  "articulaciones": [
+    "Unión entre la escápula y el tórax (escapulotorácica)"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Serrato anterior",
+      "ficha": "serrato-anterior"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Trapecio",
+      "ficha": "trapecio"
+    },
+    {
+      "nombre": "Romboides mayor",
+      "ficha": "romboides-mayor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Suele estar acortado en personas con los hombros caídos hacia adelante.",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}

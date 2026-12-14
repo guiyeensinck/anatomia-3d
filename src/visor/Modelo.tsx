@@ -6,6 +6,7 @@ import { useGLTF } from '@react-three/drei'
 import * as THREE from 'three'
 import { CAPAS, COLOR_CLASE, COLOR_SELECCION, type Capa, type ClaseMaterial, type Estructura } from '../datos/tipos'
 import { regionDe, useVisor } from '../estado/store'
+import { grupoDe } from '../datos/fichas'
 
 const RUTA_DRACO = '/draco/'
 const BASE = ['huesos', 'articulaciones', 'musculos'] as const
@@ -16,6 +17,8 @@ type Lote = { capa: Capa; malla: THREE.BatchedMesh; material: THREE.MeshStandard
 
 const IDENTIDAD = new THREE.Matrix4()
 const SELECCION = new THREE.Color(COLOR_SELECCION)
+// Resto de las mallas de la misma estructura (por ejemplo, la otra cabeza del bíceps).
+const SELECCION_GRUPO = new THREE.Color('#e0a93a')
 
 // Una estructura con músculo + tendón llega como grupo con una malla por material.
 function idDe(m: THREE.Mesh, raiz: THREE.Object3D): string {
@@ -112,14 +115,15 @@ function Grupo({ archivos }: { archivos: readonly string[] }) {
 
   // Visibilidad y color por estructura.
   useEffect(() => {
+    const grupo = new Set(seleccion ? grupoDe(seleccion, manifest) : [])
     instancias.forEach((lista, id) => {
       const e = manifest.get(id)!
       const visible =
-        id === seleccion ||
+        grupo.has(id) ||
         (!ocultas.has(id) && (!aislado || aislado.has(id)) && (!region || regionDe(e, manifest) === region))
       for (const i of lista) {
         i.lote.setVisibleAt(i.indice, visible)
-        i.lote.setColorAt(i.indice, id === seleccion ? SELECCION : i.color)
+        i.lote.setColorAt(i.indice, id === seleccion ? SELECCION : grupo.has(id) ? SELECCION_GRUPO : i.color)
       }
     })
     invalidate()

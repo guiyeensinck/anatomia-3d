@@ -1,0 +1,56 @@
+{
+  "id": "oblicuo-externo",
+  "tipo": "musculo",
+  "mallas": [
+    "external-abdominal-oblique-muscle"
+  ],
+  "nombre": {
+    "es": "Oblicuo externo del abdomen",
+    "la": "Musculus obliquus externus abdominis"
+  },
+  "tambien_conocido": [
+    "oblicuos"
+  ],
+  "explicacion": "Es la capa más superficial del costado del abdomen. Sus fibras bajan en diagonal, como al meter las manos en los bolsillos, y trabajan al girar el tronco.",
+  "origen": [
+    "Cara externa de las últimas ocho costillas"
+  ],
+  "insercion": [
+    "Cresta ilíaca",
+    "Línea alba y pubis, a través de una aponeurosis ancha"
+  ],
+  "accion": [
+    "Un solo lado rota el tronco hacia el lado contrario y lo inclina hacia su lado",
+    "Los dos lados juntos flexionan el tronco y comprimen el abdomen"
+  ],
+  "inervacion": {
+    "nervio": "Nervios toracoabdominales y subcostal",
+    "raices": "T7-T12"
+  },
+  "articulaciones": [
+    "Columna lumbar"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Oblicuo interno del lado contrario",
+      "ficha": "oblicuo-interno"
+    },
+    {
+      "nombre": "Recto abdominal",
+      "ficha": "recto-abdominal"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Erector de la columna",
+      "ficha": "erector-de-la-columna"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Distensión en deportes con giros bruscos del tronco"
+    ]
+  },
+  "revision": "sin-revisar"
+}

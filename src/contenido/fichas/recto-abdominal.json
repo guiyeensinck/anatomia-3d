@@ -1,0 +1,56 @@
+{
+  "id": "recto-abdominal",
+  "tipo": "musculo",
+  "mallas": [
+    "rectus-abdominis-muscle"
+  ],
+  "nombre": {
+    "es": "Recto abdominal",
+    "la": "Musculus rectus abdominis"
+  },
+  "tambien_conocido": [
+    "abdominales"
+  ],
+  "explicacion": "Es el músculo largo del frente del abdomen, el de los \"cuadraditos\". Dobla el tronco hacia adelante y, junto con los demás abdominales, sostiene las vísceras.",
+  "origen": [
+    "Pubis, entre la cresta y la sínfisis"
+  ],
+  "insercion": [
+    "Cartílagos de la quinta a la séptima costilla",
+    "Apófisis xifoides del esternón"
+  ],
+  "accion": [
+    "Flexiona el tronco acercando las costillas a la pelvis",
+    "Aumenta la presión dentro del abdomen al toser, pujar o exhalar con fuerza"
+  ],
+  "inervacion": {
+    "nervio": "Nervios toracoabdominales y subcostal",
+    "raices": "T7-T12"
+  },
+  "articulaciones": [
+    "Columna lumbar"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Oblicuo externo",
+      "ficha": "oblicuo-externo"
+    },
+    {
+      "nombre": "Oblicuo interno",
+      "ficha": "oblicuo-interno"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Erector de la columna",
+      "ficha": "erector-de-la-columna"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Separación de los dos rectos en la línea media (diástasis)"
+    ]
+  },
+  "revision": "sin-revisar"
+}

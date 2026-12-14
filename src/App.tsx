@@ -136,8 +136,8 @@ export default function App() {
             </div>
           </aside>
           <div className="pointer-events-none absolute inset-y-0 right-0 flex w-[392px] flex-col gap-3 p-4">
-            <div className="pointer-events-auto">
-              <Ficha />
+            <div className="pointer-events-auto max-h-full min-h-0">
+              <Ficha siempreAbierta />
             </div>
           </div>
           <div className="pointer-events-none absolute inset-x-0 bottom-4 flex flex-col items-center gap-2 pl-[352px]">
@@ -189,7 +189,7 @@ export default function App() {
                 <Capas />
               </section>
             ) : (
-              <div className="pointer-events-auto empty:hidden">
+              <div className="pointer-events-auto max-h-[68vh] empty:hidden">
                 <Ficha />
               </div>
             )}

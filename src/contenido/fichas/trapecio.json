@@ -1,0 +1,69 @@
+{
+  "id": "trapecio",
+  "tipo": "musculo",
+  "mallas": [
+    "descending-part-of-trapezius-muscle",
+    "transverse-part-of-trapezius-muscle",
+    "ascending-part-of-trapezius-muscle"
+  ],
+  "nombre": {
+    "es": "Trapecio",
+    "la": "Musculus trapezius"
+  },
+  "tambien_conocido": [],
+  "explicacion": "Es un músculo ancho con forma de rombo que cubre la nuca, los hombros y la parte alta de la espalda. Mueve y sostiene las escápulas.",
+  "origen": [
+    "Hueso occipital y ligamento nucal",
+    "Apófisis espinosas de la séptima vértebra cervical y de todas las torácicas"
+  ],
+  "insercion": [
+    "Tercio externo de la clavícula",
+    "Acromion",
+    "Espina de la escápula"
+  ],
+  "accion": [
+    "Fibras superiores: elevan el hombro",
+    "Fibras medias: juntan las escápulas",
+    "Fibras inferiores: bajan la escápula",
+    "Superiores e inferiores juntas giran la escápula hacia arriba para levantar el brazo"
+  ],
+  "inervacion": {
+    "nervio": "Nervio accesorio (XI par craneal), con ramos de los nervios cervicales",
+    "raices": "C3-C4"
+  },
+  "articulaciones": [
+    "Unión entre la escápula y el tórax (escapulotorácica)",
+    "Columna cervical"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Elevador de la escápula",
+      "ficha": "elevador-de-la-escapula"
+    },
+    {
+      "nombre": "Romboides mayor",
+      "ficha": "romboides-mayor"
+    },
+    {
+      "nombre": "Serrato anterior",
+      "ficha": "serrato-anterior"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Pectoral menor",
+      "ficha": "pectoral-menor"
+    },
+    {
+      "nombre": "Dorsal ancho",
+      "ficha": "dorsal-ancho"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Las fibras superiores suelen cargarse de tensión con el estrés y las horas frente a una pantalla. Las fibras medias e inferiores tienden a estar débiles.",
+    "lesiones": [
+      "Dolor y rigidez en cuello y hombros por tensión sostenida"
+    ]
+  },
+  "revision": "sin-revisar"
+}

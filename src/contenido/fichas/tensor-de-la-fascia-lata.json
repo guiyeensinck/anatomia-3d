@@ -1,0 +1,64 @@
+{
+  "id": "tensor-de-la-fascia-lata",
+  "tipo": "musculo",
+  "mallas": [
+    "tensor-fasciae-latae"
+  ],
+  "nombre": {
+    "es": "Tensor de la fascia lata",
+    "la": "Musculus tensor fasciae latae"
+  },
+  "tambien_conocido": [
+    "TFL"
+  ],
+  "explicacion": "Es un músculo chico en el costado y frente de la cadera. Se continúa hacia abajo con una banda fibrosa larga, el tracto iliotibial, que llega hasta la rodilla.",
+  "origen": [
+    "Espina ilíaca anterosuperior y parte anterior de la cresta ilíaca"
+  ],
+  "insercion": [
+    "Tracto iliotibial, que sigue hasta el cóndilo lateral de la tibia"
+  ],
+  "accion": [
+    "Flexiona, separa y rota hacia adentro el muslo",
+    "Tensa el tracto iliotibial y ayuda a estabilizar la rodilla"
+  ],
+  "inervacion": {
+    "nervio": "Nervio glúteo superior",
+    "raices": "L4-S1"
+  },
+  "articulaciones": [
+    "Cadera",
+    "Rodilla, a través del tracto iliotibial"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Glúteo medio",
+      "ficha": "gluteo-medio"
+    },
+    {
+      "nombre": "Glúteo menor",
+      "ficha": "gluteo-menor"
+    },
+    {
+      "nombre": "Iliopsoas",
+      "ficha": "iliopsoas"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Glúteo mayor",
+      "ficha": "gluteo-mayor"
+    },
+    {
+      "nombre": "Aductor mayor",
+      "ficha": "aductor-mayor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Síndrome de la banda iliotibial, con dolor en la cara externa de la rodilla, frecuente en corredores y ciclistas"
+    ]
+  },
+  "revision": "sin-revisar"
+}

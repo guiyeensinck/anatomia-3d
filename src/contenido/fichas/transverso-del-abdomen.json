@@ -1,0 +1,49 @@
+{
+  "id": "transverso-del-abdomen",
+  "tipo": "musculo",
+  "mallas": [
+    "transversus-abdominis-muscle"
+  ],
+  "nombre": {
+    "es": "Transverso del abdomen",
+    "la": "Musculus transversus abdominis"
+  },
+  "tambien_conocido": [
+    "faja abdominal"
+  ],
+  "explicacion": "Es la capa más profunda del abdomen y sus fibras van en horizontal, como un cinturón. Funciona como una faja natural que sostiene la cintura.",
+  "origen": [
+    "Cara interna de los cartílagos de las últimas seis costillas",
+    "Fascia toracolumbar",
+    "Cresta ilíaca",
+    "Ligamento inguinal"
+  ],
+  "insercion": [
+    "Línea alba y pubis, a través de una aponeurosis"
+  ],
+  "accion": [
+    "Comprime el abdomen como una faja",
+    "Ayuda a estabilizar la zona lumbar antes de mover brazos o piernas"
+  ],
+  "inervacion": {
+    "nervio": "Nervios toracoabdominales, subcostal, iliohipogástrico e ilioinguinal",
+    "raices": "T7-L1"
+  },
+  "articulaciones": [],
+  "agonistas": [
+    {
+      "nombre": "Oblicuo interno",
+      "ficha": "oblicuo-interno"
+    },
+    {
+      "nombre": "Multífidos",
+      "ficha": "multifidos"
+    }
+  ],
+  "antagonistas": [],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}

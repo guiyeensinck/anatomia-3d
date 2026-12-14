@@ -1,0 +1,61 @@
+{
+  "id": "aductor-largo",
+  "tipo": "musculo",
+  "mallas": [
+    "adductor-longus"
+  ],
+  "nombre": {
+    "es": "Aductor largo",
+    "la": "Musculus adductor longus"
+  },
+  "tambien_conocido": [
+    "aductores"
+  ],
+  "explicacion": "Es el aductor más superficial de la cara interna del muslo y el que se palpa como una cuerda cerca de la ingle.",
+  "origen": [
+    "Cuerpo del pubis, debajo de la cresta"
+  ],
+  "insercion": [
+    "Tercio medio de la línea áspera del fémur"
+  ],
+  "accion": [
+    "Acerca el muslo a la línea media",
+    "Ayuda a flexionar la cadera"
+  ],
+  "inervacion": {
+    "nervio": "Nervio obturador",
+    "raices": "L2-L4"
+  },
+  "articulaciones": [
+    "Cadera"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Aductor mayor",
+      "ficha": "aductor-mayor"
+    },
+    {
+      "nombre": "Aductor corto"
+    },
+    {
+      "nombre": "Pectíneo"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Glúteo medio",
+      "ficha": "gluteo-medio"
+    },
+    {
+      "nombre": "Glúteo menor",
+      "ficha": "gluteo-menor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Desgarro o tendinopatía de aductores, con dolor en la ingle, típico en deportes con cambios de dirección"
+    ]
+  },
+  "revision": "sin-revisar"
+}

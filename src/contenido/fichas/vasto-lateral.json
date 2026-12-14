@@ -1,0 +1,56 @@
+{
+  "id": "vasto-lateral",
+  "tipo": "musculo",
+  "mallas": [
+    "vastus-lateralis-muscle"
+  ],
+  "nombre": {
+    "es": "Vasto lateral",
+    "la": "Musculus vastus lateralis"
+  },
+  "tambien_conocido": [
+    "cuádriceps"
+  ],
+  "explicacion": "Es la porción más grande del cuádriceps y ocupa la cara externa del muslo.",
+  "origen": [
+    "Trocánter mayor y labio lateral de la línea áspera del fémur"
+  ],
+  "insercion": [
+    "Rótula y, a través del ligamento rotuliano, tuberosidad de la tibia"
+  ],
+  "accion": [
+    "Estira la rodilla"
+  ],
+  "inervacion": {
+    "nervio": "Nervio femoral",
+    "raices": "L2-L4"
+  },
+  "articulaciones": [
+    "Rodilla"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Recto femoral",
+      "ficha": "recto-femoral"
+    },
+    {
+      "nombre": "Vasto medial",
+      "ficha": "vasto-medial"
+    },
+    {
+      "nombre": "Vasto intermedio",
+      "ficha": "vasto-intermedio"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Isquiotibiales",
+      "ficha": "biceps-femoral"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "El cuádriceps es de los músculos que más fuerza pierden con la edad si no se lo entrena.",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}

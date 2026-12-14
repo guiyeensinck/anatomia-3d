@@ -1,0 +1,64 @@
+{
+  "id": "dorsal-ancho",
+  "tipo": "musculo",
+  "mallas": [
+    "latissimus-dorsi-muscle"
+  ],
+  "nombre": {
+    "es": "Dorsal ancho",
+    "la": "Musculus latissimus dorsi"
+  },
+  "tambien_conocido": [
+    "dorsal"
+  ],
+  "explicacion": "Es el músculo más ancho de la espalda. Trabaja al tirar de algo hacia vos, al remar, al nadar o al colgarte de una barra.",
+  "origen": [
+    "Apófisis espinosas de las últimas seis vértebras torácicas",
+    "Fascia toracolumbar",
+    "Cresta ilíaca",
+    "Últimas tres o cuatro costillas"
+  ],
+  "insercion": [
+    "Fondo del surco intertubercular del húmero"
+  ],
+  "accion": [
+    "Lleva el brazo hacia atrás",
+    "Acerca el brazo al cuerpo",
+    "Rota el brazo hacia adentro"
+  ],
+  "inervacion": {
+    "nervio": "Nervio toracodorsal",
+    "raices": "C6-C8"
+  },
+  "articulaciones": [
+    "Hombro (glenohumeral)"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Redondo mayor"
+    },
+    {
+      "nombre": "Pectoral mayor",
+      "ficha": "pectoral-mayor"
+    },
+    {
+      "nombre": "Tríceps braquial, cabeza larga",
+      "ficha": "triceps-braquial"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Deltoides",
+      "ficha": "deltoides"
+    },
+    {
+      "nombre": "Trapecio, fibras superiores",
+      "ficha": "trapecio"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Cuando está acortado limita levantar los brazos por encima de la cabeza.",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}

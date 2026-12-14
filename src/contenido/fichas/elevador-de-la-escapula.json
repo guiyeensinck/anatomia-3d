@@ -1,0 +1,60 @@
+{
+  "id": "elevador-de-la-escapula",
+  "tipo": "musculo",
+  "mallas": [
+    "levator-scapulae"
+  ],
+  "nombre": {
+    "es": "Elevador de la escápula",
+    "la": "Musculus levator scapulae"
+  },
+  "tambien_conocido": [
+    "angular de la escápula"
+  ],
+  "explicacion": "Va del costado del cuello a la punta superior de la escápula. Es el músculo que sube el hombro al encogerlo.",
+  "origen": [
+    "Apófisis transversas de las primeras cuatro vértebras cervicales"
+  ],
+  "insercion": [
+    "Ángulo superior de la escápula"
+  ],
+  "accion": [
+    "Eleva la escápula",
+    "Con la escápula fija, inclina el cuello hacia su lado"
+  ],
+  "inervacion": {
+    "nervio": "Ramos de los nervios cervicales y nervio dorsal de la escápula",
+    "raices": "C3-C5"
+  },
+  "articulaciones": [
+    "Unión entre la escápula y el tórax (escapulotorácica)",
+    "Columna cervical"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Trapecio, fibras superiores",
+      "ficha": "trapecio"
+    },
+    {
+      "nombre": "Romboides mayor",
+      "ficha": "romboides-mayor"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Trapecio, fibras inferiores",
+      "ficha": "trapecio"
+    },
+    {
+      "nombre": "Serrato anterior",
+      "ficha": "serrato-anterior"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Es una zona típica de rigidez cuando se pasan muchas horas sentado o con el cuello adelantado.",
+    "lesiones": [
+      "Dolor y rigidez al girar el cuello"
+    ]
+  },
+  "revision": "sin-revisar"
+}

@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
 import { ETIQUETA_CAPA, nombreDe, sinAcentos, type Estructura } from '../datos/tipos'
 import { useVisor } from '../estado/store'
+import { FICHAS } from '../datos/fichas'
 import { IconoBuscar, IconoCerrar } from './iconos'
 
 const LADO = { izquierdo: 'izq.', derecho: 'der.' } as const
@@ -8,6 +9,7 @@ const LADO = { izquierdo: 'izq.', derecho: 'der.' } as const
 export function Buscador() {
   const manifest = useVisor((s) => s.manifest)
   const irA = useVisor((s) => s.irA)
+  const irAFicha = useVisor((s) => s.irAFicha)
   const [texto, setTexto] = useState('')
   const [abierto, setAbierto] = useState(false)
   const entrada = useRef<HTMLInputElement>(null)
@@ -37,6 +39,24 @@ export function Buscador() {
     return hallados.sort((a, b) => a.puntos - b.puntos || (a.e.lado === 'derecho' ? -1 : 1)).slice(0, 40)
   }, [texto, indice])
 
+  // Las fichas van primero: se buscan también por su nombre común ("gemelos", "cuádriceps").
+  const fichas = useMemo(() => {
+    const q = sinAcentos(texto.trim())
+    if (q.length < 2) return []
+    const palabras = q.split(/\s+/)
+    return [...FICHAS.values()]
+      .map((f) => ({ f, clave: sinAcentos([f.nombre.es, f.nombre.la, ...f.tambien_conocido].join(' | ')) }))
+      .filter(({ clave }) => palabras.every((p) => clave.includes(p)))
+      .map(({ f }) => f)
+      .sort((a, b) => a.nombre.es.localeCompare(b.nombre.es))
+  }, [texto])
+
+  const cerrar = () => {
+    setTexto('')
+    setAbierto(false)
+    entrada.current?.blur()
+  }
+
   const elegir = (id: string) => {
     irA(id)
     setTexto('')
@@ -64,7 +84,10 @@ export function Buscador() {
           }}
           onFocus={() => setAbierto(true)}
           onKeyDown={(e) => {
-            if (e.key === 'Enter' && resultados[0]) elegir(resultados[0].e.id)
+            if (e.key === 'Enter') {
+              if (fichas[0]) (irAFicha(fichas[0].id), cerrar())
+              else if (resultados[0]) elegir(resultados[0].e.id)
+            }
             if (e.key === 'Escape') setAbierto(false)
           }}
         />
@@ -89,7 +112,19 @@ export function Buscador() {
           aria-label="Resultados"
           className="absolute inset-x-0 top-full z-20 mt-2 max-h-[50vh] overflow-y-auto overscroll-contain rounded-2xl border border-white/10 bg-[#161d24] py-1 shadow-2xl"
         >
-          {resultados.length === 0 && <li className="px-4 py-3 text-sm text-white/60">No encontré nada con ese nombre.</li>}
+          {resultados.length === 0 && fichas.length === 0 && <li className="px-4 py-3 text-sm text-white/60">No encontré nada con ese nombre.</li>}
+          {fichas.map((f) => (
+            <li key={f.id} role="option" aria-selected={false}>
+              <button
+                type="button"
+                className="flex min-h-12 w-full flex-col justify-center px-4 py-1.5 text-left hover:bg-white/8 focus-visible:bg-white/8 focus-visible:outline-none"
+                onClick={() => (irAFicha(f.id), cerrar())}
+              >
+                <span className="text-[15px] leading-snug font-medium text-white">{f.nombre.es}</span>
+                <span className="text-xs text-amber-300/90">Músculo con ficha completa</span>
+              </button>
+            </li>
+          ))}
           {resultados.map(({ e }) => (
             <li key={e.id} role="option" aria-selected={false}>
               <button

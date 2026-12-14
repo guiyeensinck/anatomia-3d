@@ -1,0 +1,68 @@
+{
+  "id": "biceps-femoral",
+  "tipo": "musculo",
+  "mallas": [
+    "long-head-of-biceps-femoris",
+    "short-head-of-biceps-femoris"
+  ],
+  "nombre": {
+    "es": "Bíceps femoral",
+    "la": "Musculus biceps femoris"
+  },
+  "tambien_conocido": [
+    "isquiotibiales"
+  ],
+  "explicacion": "Es el isquiotibial de la cara externa de la parte de atrás del muslo. Junto con el semitendinoso y el semimembranoso dobla la rodilla y lleva la pierna hacia atrás.",
+  "origen": [
+    "Cabeza larga: tuberosidad isquiática",
+    "Cabeza corta: línea áspera del fémur"
+  ],
+  "insercion": [
+    "Cabeza del peroné"
+  ],
+  "accion": [
+    "Dobla la rodilla",
+    "La cabeza larga extiende la cadera",
+    "Con la rodilla doblada, rota la pierna hacia afuera"
+  ],
+  "inervacion": {
+    "nervio": "Nervio ciático: porción tibial para la cabeza larga y porción fibular común para la cabeza corta",
+    "raices": "L5-S2"
+  },
+  "articulaciones": [
+    "Cadera, solo la cabeza larga",
+    "Rodilla"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Semitendinoso",
+      "ficha": "semitendinoso"
+    },
+    {
+      "nombre": "Semimembranoso",
+      "ficha": "semimembranoso"
+    },
+    {
+      "nombre": "Glúteo mayor",
+      "ficha": "gluteo-mayor"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Cuádriceps",
+      "ficha": "recto-femoral"
+    },
+    {
+      "nombre": "Iliopsoas",
+      "ficha": "iliopsoas"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "Los isquiotibiales suelen estar acortados en personas que pasan muchas horas sentadas, y con los años pierden elasticidad.",
+    "lesiones": [
+      "Desgarro al correr rápido o al frenar, el más frecuente de los isquiotibiales",
+      "Tendinopatía en la inserción del isquion, con dolor al estar sentado"
+    ]
+  },
+  "revision": "sin-revisar"
+}

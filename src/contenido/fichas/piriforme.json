@@ -1,0 +1,51 @@
+{
+  "id": "piriforme",
+  "tipo": "musculo",
+  "mallas": [
+    "piriformis-muscle"
+  ],
+  "nombre": {
+    "es": "Piriforme",
+    "la": "Musculus piriformis"
+  },
+  "tambien_conocido": [
+    "piramidal"
+  ],
+  "explicacion": "Es un músculo chico y profundo de la cola, con forma de pera. El nervio ciático pasa pegado a él, por eso puede dar síntomas que bajan por la pierna.",
+  "origen": [
+    "Cara anterior del sacro"
+  ],
+  "insercion": [
+    "Trocánter mayor del fémur, borde superior"
+  ],
+  "accion": [
+    "Rota el muslo hacia afuera con la cadera extendida",
+    "Separa el muslo cuando la cadera está flexionada"
+  ],
+  "inervacion": {
+    "nervio": "Nervio del músculo piriforme",
+    "raices": "S1-S2"
+  },
+  "articulaciones": [
+    "Cadera"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Glúteo mayor",
+      "ficha": "gluteo-mayor"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Glúteo menor",
+      "ficha": "gluteo-menor"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": [
+      "Síndrome del piriforme: dolor en la cola que puede irradiarse por la parte de atrás del muslo"
+    ]
+  },
+  "revision": "sin-revisar"
+}

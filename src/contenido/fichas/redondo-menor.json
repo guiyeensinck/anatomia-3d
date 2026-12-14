@@ -1,0 +1,49 @@
+{
+  "id": "redondo-menor",
+  "tipo": "musculo",
+  "mallas": [
+    "teres-minor-muscle"
+  ],
+  "nombre": {
+    "es": "Redondo menor",
+    "la": "Musculus teres minor"
+  },
+  "tambien_conocido": [
+    "manguito rotador"
+  ],
+  "explicacion": "Es el más chico del manguito rotador. Trabaja en equipo con el infraespinoso para rotar el brazo hacia afuera.",
+  "origen": [
+    "Borde lateral de la escápula"
+  ],
+  "insercion": [
+    "Tubérculo mayor del húmero, carilla inferior"
+  ],
+  "accion": [
+    "Rota el brazo hacia afuera",
+    "Estabiliza la cabeza del húmero"
+  ],
+  "inervacion": {
+    "nervio": "Nervio axilar",
+    "raices": "C5-C6"
+  },
+  "articulaciones": [
+    "Hombro (glenohumeral)"
+  ],
+  "agonistas": [
+    {
+      "nombre": "Infraespinoso",
+      "ficha": "infraespinoso"
+    }
+  ],
+  "antagonistas": [
+    {
+      "nombre": "Subescapular",
+      "ficha": "subescapular"
+    }
+  ],
+  "a_los_50": {
+    "cambios": "",
+    "lesiones": []
+  },
+  "revision": "sin-revisar"
+}
