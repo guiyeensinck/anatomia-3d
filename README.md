@@ -16,6 +16,18 @@ npm run build      # build estático en dist/
 
 Requiere Node 22 o superior. Los GLB ya están en el repo: no hace falta Blender para correr la app.
 
+## Deploy
+
+Producción: <https://anatomia-3d-production-fa7467bd.up.railway.app>
+
+El sitio está en Railway como Website (build estático servido desde su CDN, sin contenedor). El servicio está conectado a este repo: cada push a `main` construye con `npm run build` y publica `dist/`.
+
+Para desplegar a mano desde la carpeta del proyecto (requiere la CLI de Railway 5.81 o superior):
+
+```bash
+npx @railway/cli@latest up --website
+```
+
 ## Regenerar los GLB
 
 Los archivos fuente del modelo no están en el repo. Para regenerar `public/modelo/`:
